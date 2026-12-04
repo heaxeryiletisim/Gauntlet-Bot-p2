@@ -1,0 +1,22 @@
+# Default language for players who have not chosen one, and for the console.
+# Available: tr, en, de, es, fr, ru, pt, zh
+default-language: en
+
+# Maximum number of bots alive at the same time.
+max-bots: 20
+
+bot:
+  # Item every bot holds in its main hand (a Bukkit material name, or NONE).
+  weapon: IRON_SWORD
+  # Walking speed multiplier.
+  speed: 1.0
+  # Whether bots drop their items and experience when they die.
+  drop-items: false
+
+# A bot starts attacking a player who hits it.
+revenge-mode: true
+
+# Idle bots automatically attack the nearest survival/adventure player.
+auto-target:
+  enabled: false
+  radius: 16.0
